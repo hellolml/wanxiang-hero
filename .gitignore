@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Godot
+game/.godot/
+.godot/
+*.translation
+
+# Blender automatic backups
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+*.pyc
+
+# Local builds & temp
+builds/
+work/
